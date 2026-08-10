@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ff8fb8">
+<title>Império • Adesivos de Unhas 💅</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&amp;family=Quicksand:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#fff0f4;--card:#fff;--pink:#ff6fa5;--deep:#d63384;--gold:#e6b85c;--text:#7a4a5b;--soft:#ffdce8;--shadow:0 10px 26px rgba(214,51,132,.16);--radius:22px}
+body{font-family:'Quicksand',sans-serif;color:var(--text);background:var(--bg);background-image:radial-gradient(#ffd9e6 1.2px,transparent 1.3px);background-size:22px 22px;padding-bottom:120px}
+h1,h2,h3{font-family:'Dancing Script',cursive;color:var(--deep)}
+header{text-align:center;padding:26px 16px 22px;background:linear-gradient(180deg,#fff,#ffe9f1);border-bottom-left-radius:34px;border-bottom-right-radius:34px;box-shadow:var(--shadow)}
+.crown{font-size:46px;filter:drop-shadow(0 3px 6px rgba(230,184,92,.5));animation:float 3s ease-in-out infinite;cursor:pointer;user-select:none}
+@keyframes float{50%{transform:translateY(-6px)}}
+header h1{font-size:3.4rem;line-height:1;cursor:pointer;user-select:none}
+.tag{letter-spacing:3px;text-transform:uppercase;font-size:.72rem;font-weight:800;color:var(--pink);margin-top:4px}
+.social{display:flex;gap:10px;justify-content:center;margin-top:16px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:50px;color:#fff;font-weight:800;text-decoration:none;font-size:.9rem;box-shadow:0 6px 16px rgba(0,0,0,.15);transition:.2s}
+.btn:active{transform:scale(.95)}
+.insta{background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5)}
+.zap{background:linear-gradient(45deg,#25D366,#128C7E)}
+.insta-banner{display:block;max-width:1100px;margin:18px auto 0;padding:14px 18px;text-align:center;border-radius:18px;background:linear-gradient(90deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5,#d62976);background-size:300% 100%;animation:slide 6s linear infinite;color:#fff;font-weight:800;text-decoration:none;box-shadow:var(--shadow);font-size:.95rem}
+@keyframes slide{to{background-position:300% 0}}
+.hero{text-align:center;margin:26px 14px 12px}
+.hero h2{font-size:2.3rem}
+.hero p{letter-spacing:2px;text-transform:uppercase;font-size:.72rem;font-weight:800;color:var(--pink);margin-top:4px}
+.filters{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;max-width:720px;margin:0 auto;padding:0 14px}
+.filters input{flex:1;min-width:180px}
+.filters select{width:auto}
+input,select,textarea{padding:12px 16px;border-radius:50px;border:2px solid var(--soft);font-family:inherit;font-size:.95rem;background:#fff;color:var(--text);outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--pink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;max-width:1100px;margin:16px auto;padding:0 14px}
+.card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid #ffe1ec;transition:.25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-4px)}
+.card img{width:100%;height:170px;object-fit:cover;background:#fff}
+.card .info{padding:12px;text-align:center;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:1.5rem;line-height:1.1}
+.card .desc{font-size:.78rem;opacity:.85;flex:1}
+.price{font-weight:800;color:var(--deep)}
+.btn-pink{background:linear-gradient(45deg,var(--pink),var(--deep));border:none;color:#fff;padding:12px 18px;border-radius:50px;font-weight:800;cursor:pointer;width:100%;font-size:.92rem;box-shadow:0 6px 16px rgba(214,51,132,.3)}
+.btn-pink:active{transform:scale(.97)}
+.empty{text-align:center;padding:40px 20px}
+.empty .big{font-size:64px}
+footer{text-align:center;margin:34px 0 10px;font-size:.8rem;opacity:.75;font-weight:600}
+.floats{position:fixed;left:12px;bottom:12px;display:flex;flex-direction:column;gap:10px;z-index:70}
+.fab{width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;text-decoration:none;box-shadow:0 10px 22px rgba(0,0,0,.25);transition:.2s}
+.fab:active{transform:scale(.9)}
+.fab.zap{background:linear-gradient(45deg,#25D366,#128C7E)}
+.fab.insta{background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf)}
+.cartf{position:fixed;right:12px;bottom:12px;z-index:70;background:linear-gradient(45deg,var(--pink),var(--deep));color:#fff;border:none;padding:15px 20px;border-radius:50px;font-weight:800;box-shadow:0 10px 24px rgba(214,51,132,.45);cursor:pointer;font-size:.92rem;font-family:inherit}
+.pulse{animation:pulse .5s}
+@keyframes pulse{50%{transform:scale(1.12)}}
+.overlay{position:fixed;inset:0;background:rgba(122,74,91,.5);backdrop-filter:blur(3px);z-index:90;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:#fff;width:100%;max-width:600px;max-height:90vh;overflow-y:auto;border-radius:28px 28px 0 0;padding:22px 18px 30px;animation:up .3s}
+@keyframes up{from{transform:translateY(40px);opacity:.4}}
+@media(min-width:640px){.overlay{align-items:center}.sheet{border-radius:28px;margin:20px}}
+.sheet h2{font-size:2.1rem;margin-bottom:8px}
+.x{float:right;background:var(--soft);border:none;width:36px;height:36px;border-radius:50%;font-size:15px;cursor:pointer;color:var(--deep);font-weight:800}
+.srow,.lrow{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px dashed var(--soft)}
+.srow img,.lrow img{width:52px;height:52px;object-fit:cover;border-radius:12px}
+.sinfo{flex:1;display:flex;flex-direction:column;font-size:.85rem}
+.qtd{display:flex;align-items:center;gap:8px}
+.qtd button{width:30px;height:30px;border-radius:50%;border:2px solid var(--soft);background:#fff;color:var(--deep);font-weight:800;cursor:pointer}
+.totline{display:flex;justify-content:space-between;padding:8px 2px;font-weight:700}
+.totline.big{font-size:1.15rem;color:var(--deep)}
+.hint{font-size:.75rem;opacity:.75;margin-top:8px;text-align:center}
+.field{margin-bottom:10px}
+.field label{font-size:.72rem;font-weight:800;display:block;margin-bottom:4px;color:var(--deep);text-transform:uppercase;letter-spacing:1px}
+.field input,.field textarea,.field select{width:100%;border-radius:14px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+details{background:#fff7fa;border:2px solid var(--soft);border-radius:16px;padding:12px;margin-bottom:12px}
+summary{font-weight:800;color:var(--deep);cursor:pointer}
+details[open] summary{margin-bottom:10px}
+.preview{width:90px;height:90px;object-fit:cover;border-radius:14px;margin:4px 0;box-shadow:var(--shadow)}
+.mini{border:none;background:var(--soft);border-radius:10px;padding:6px 9px;cursor:pointer;font-size:.9rem}
+.btn-danger{width:100%;margin-top:12px;background:#ffe3e3;border:2px solid #ffb3b3;color:#c0392b;padding:10px;border-radius:14px;font-weight:800;cursor:pointer;font-family:inherit}
+.btn-ghost{width:100%;margin-top:10px;background:#fff;border:2px solid var(--soft);color:var(--deep);padding:11px;border-radius:50px;font-weight:800;cursor:pointer;font-family:inherit}
+.linklike{display:block;text-align:center;margin-top:10px;text-decoration:none}
+.passos{margin:12px 0 0 18px;font-size:.82rem;display:grid;gap:6px}
+#toast{position:fixed;top:14px;left:50%;transform:translateX(-50%);background:linear-gradient(45deg,var(--pink),var(--deep));color:#fff;padding:11px 24px;border-radius:50px;font-weight:800;z-index:120;opacity:0;pointer-events:none;transition:.3s;box-shadow:0 8px 20px rgba(214,51,132,.4)}
+#toast.on{opacity:1}
+</style>
+</head>
+<body>
+<div id="toast" class="">Configurações salvas 💖</div>
+
+<header>
+  <div class="crown">👑</div>
+  <h1 id="logo">Império</h1>
+  <div class="tag">Adesivos de Unhas 💅</div>
+  <div class="social">
+    <a id="instaTop" class="btn insta" target="_blank" rel="noopener" href="https://instagram.com/unhaestampada">📸 @unhaestampada</a>
+    <a id="zapTop" class="btn zap" target="_blank" rel="noopener" href="https://wa.me/5586988784327">💬 WhatsApp</a>
+  </div>
+</header>
+
+<a id="instaBanner" class="insta-banner" target="_blank" rel="noopener" href="https://instagram.com/unhaestampada">✨ Siga @unhaestampada no Instagram 💖</a>
+
+<section class="hero">
+  <h2>Adesivos que vendem sozinhos ✨</h2>
+  <p>coleção 2025 — pronta entrega</p>
+</section>
+
+<div class="filters">
+  <input id="busca" type="text" placeholder="🔍 Buscar adesivo (ex: floral)...">
+  <select id="filtro"><option value="">Todos os estilos</option></select>
+</div>
+
+<main id="grade" class="grid"></main>
+<div id="vazio" class="empty">
+  <div class="big">🌸</div>
+  <p>Novidades chegando em breve 💖</p>
+</div>
+
+<footer>💖 coleção 2025 — pronta entrega • feito com amor 💅</footer>
+
+<div class="floats">
+  <a id="zapFab" class="fab zap" target="_blank" rel="noopener" title="WhatsApp" href="https://wa.me/5586988784327">💬</a>
+  <a id="instaFab" class="fab insta" target="_blank" rel="noopener" title="Instagram" href="https://instagram.com/unhaestampada">📸</a>
+</div>
+<button id="cartBtn" class="cartf">🛍️ Sacola • <span id="cartCount">0</span> | <span id="cartTotal">R$&nbsp;0,00</span></button>
+
+<!-- SACOLA -->
+<div id="ovSacola" class="overlay" hidden="">
+  <div class="sheet">
+    <button class="x" onclick="fechar('ovSacola')">✕</button>
+    <h2>Sua Sacola 🛍️</h2>
+    <div id="sacolaItens"></div>
+    <div class="totline"><span>Subtotal</span><b id="subTotal">R$ 0,00</b></div>
+    <div class="totline big"><span>Total no Pix</span><b id="totPix">R$ 0,00</b></div>
+    <button class="btn-pink" onclick="abrirPix()">Gerar Pix e QR Code 💖</button>
+    <p class="hint">Sem taxas — o valor cai direto na chave da lojista 💕</p>
+  </div>
+</div>
+
+<!-- PIX -->
+<div id="ovPix" class="overlay" hidden="">
+  <div class="sheet">
+    <button class="x" onclick="fechar('ovPix')">✕</button>
+    <h2>Pagamento via Pix 💠</h2>
+    <div id="qrWrap" style="text-align:center"><div id="qr" style="display:inline-block;padding:10px;background:#fff;border-radius:14px;box-shadow:var(--shadow)"></div></div>
+    <div class="field"><label>Pix Copia e Cola</label><textarea id="pixCode" rows="3" readonly=""></textarea></div>
+    <button class="btn-pink" onclick="copiarPix()">📋 Copiar código</button>
+    <p class="hint" id="pixChave"></p>
+    <a id="zapPedido" class="btn-pink linklike" target="_blank" rel="noopener">💬 Enviar pedido no WhatsApp</a>
+    <button class="btn-ghost" onclick="confirmarPedido()">✅ Pronto, já paguei</button>
+  </div>
+</div>
+
+<!-- PAINEL OCULTO DA LOJISTA -->
+<div id="ovAdmin" class="overlay" hidden="">
+  <div class="sheet">
+    <button class="x" onclick="fechar('ovAdmin')">✕</button>
+    <h2>Painel da Lojista 🔐</h2>
+    <p class="hint"><span id="countModelos"></span> • limite de 100 fotos</p>
+    <details open=""><summary>⚙️ Configurações da loja &amp; redes</summary>
+      <div class="field"><label>Nome da loja</label><input id="cNome"></div>
+      <div class="field"><label>WhatsApp (com DDD)</label><input id="cWhats" inputmode="numeric"></div>
+      <div class="field"><label>Instagram (usuário ou link)</label><input id="cInsta" placeholder="@seuinstagram"></div>
+      <div class="field"><label>Chave Pix</label><input id="cPix"></div>
+      <div class="field"><label>Nome do titular</label><input id="cTitular"></div>
+      <div class="field"><label>Cidade</label><input id="cCidade"></div>
+      <button class="btn-pink" onclick="salvarCfg()">Salvar configurações 💾</button>
+    </details>
+    <details><summary>💅 Novo adesivo / editar</summary>
+      <div class="field"><label>Foto do adesivo</label><input id="aFotoFile" type="file" accept="image/*" onchange="lerFoto(this)"></div>
+      <div class="field"><label>Ou cole uma URL de imagem</label><input id="aFotoUrl"></div>
+      <img id="aPreview" class="preview" hidden="" alt="">
+      <div class="row2">
+        <div class="field"><label>Nome</label><input id="aNome"></div>
+        <div class="field"><label>Preço (R$)</label><input id="aPreco" inputmode="decimal"></div>
+      </div>
+      <div class="row2">
+        <div class="field"><label>Categoria</label><input id="aCat" list="cats"></div>
+        <div class="field"><label>Código</label><input id="aCod"></div>
+      </div>
+      <datalist id="cats"></datalist>
+      <div class="field"><label>Descrição (o que a cliente lê)</label><textarea id="aDesc" rows="2"></textarea></div>
+      <button class="btn-pink" onclick="salvarAdesivo()">Salvar adesivo 💾</button>
+      <button class="btn-ghost" id="cancelEdit" hidden="" onclick="cancelarEdicao()">Cancelar edição</button>
+    </details>
+    <details><summary>📦 Adesivos no catálogo</summary>
+      <div id="listaAdmin"></div>
+      <button class="btn-danger" onclick="zerar()">🗑️ Zerar catálogo</button>
+    </details>
+    <details open=""><summary>🚀 Publicar (GitHub Pages)</summary>
+      <button class="btn-pink" onclick="baixar()">⬇️ Baixar .html</button>
+      <ol class="passos">
+        <li>Crie um repositório público no GitHub (ex: <code>catalogo-adesivos</code>).</li>
+        <li>Envie o arquivo como <code>index.html</code>.</li>
+        <li>Settings → Pages → Branch <code>main</code> / root → Save.</li>
+        <li>Seu link fica <code>https://SEUUSUARIO.github.io/catalogo-adesivos</code> — mande no WhatsApp e coloque na bio do Instagram 💖</li>
+      </ol>
+    </details>
+  </div>
+</div>
+
+<script id="dados" type="application/json">{"cfg":{"nome":"unhaestampada","whats":"86988784327","insta":"@unhaestampada","pix":"06164531322","titular":"moises barros marques","cidade":"teresina"},"itens":[]}</script>
+<script>
+const $=s=>document.querySelector(s);
+const LS='imperio_adesivos_v2';
+let state={cfg:{nome:'Império',whats:'86988784327',insta:'',pix:'',titular:'',cidade:'Teresina'},itens:[]};
+let cart={},editId=null,fotoData='';
+
+function load(){
+  let emb='';try{emb=document.getElementById('dados').textContent.trim();}catch(e){}
+  if(emb){try{state=JSON.parse(emb);}catch(e){}}
+  else{try{const ls=localStorage.getItem(LS);if(ls)state=JSON.parse(ls);}catch(e){}}
+  state.cfg=Object.assign({nome:'Império',whats:'86988784327',insta:'',pix:'',titular:'',cidade:'Teresina'},state.cfg||{});
+  state.itens=state.itens||[];
+}
+function save(){try{localStorage.setItem(LS,JSON.stringify(state));}catch(e){toast('⚠️ Sem espaço — use fotos menores');}}
+const brl=v=>(Number(v)||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),2200);}
+
+/* ===== REDES SOCIAIS ===== */
+function waLink(){let d=(state.cfg.whats||'').replace(/\D/g,'');if(d&&d.length<=11)d='55'+d;return 'https://wa.me/'+d;}
+function instaHandle(){let h=(state.cfg.insta||'').trim();h=h.replace(/https?:\/\/(www\.)?instagram\.com\//i,'').replace(/^@/,'').replace(/\/.*$/,'');return h?'@'+h:'';}
+function instaLink(){const h=instaHandle();return h?'https://instagram.com/'+h.slice(1):'https://instagram.com';}
+function renderSocial(){
+  const h=instaHandle(),il=instaLink(),wl=waLink();
+  ['instaTop','instaFab','instaBanner'].forEach(id=>document.getElementById(id).href=il);
+  ['zapTop','zapFab'].forEach(id=>document.getElementById(id).href=wl);
+  $('#instaTop').innerHTML='📸 '+(h||'Instagram');
+  $('#instaBanner').innerHTML=h?('✨ Siga '+esc(h)+' no Instagram 💖'):'✨ Siga no Instagram e veja as novidades 💖';
+}
+
+/* ===== CATÁLOGO ===== */
+function cats(){return [...new Set(state.itens.map(i=>i.cat).filter(Boolean))];}
+function renderFiltro(){const sel=$('#filtro'),cur=sel.value;sel.innerHTML='<option value="">Todos os estilos</option>'+cats().map(c=>'<option>'+esc(c)+'</option>').join('');if([...sel.options].some(o=>o.value===cur))sel.value=cur;$('#cats').innerHTML=cats().map(c=>'<option value="'+esc(c)+'">').join('');}
+function renderGrid(){
+  const q=$('#busca').value.toLowerCase(),f=$('#filtro').value;
+  const itens=state.itens.filter(i=>(!f||i.cat===f)&&(!q||(i.nome+' '+(i.desc||'')+' '+(i.cod||'')+' '+(i.cat||'')).toLowerCase().includes(q)));
+  $('#grade').innerHTML=itens.map(i=>'<div class="card"><img src="'+i.foto+'" alt="'+esc(i.nome)+'" loading="lazy"><div class="info"><h3>'+esc(i.nome)+'</h3>'+(i.desc?'<p class="desc">'+esc(i.desc)+'</p>':'')+'<span class="price">'+brl(i.preco)+'</span><button class="btn-pink" onclick="addCart('+i.id+')">Quero 💖</button></div></div>').join('');
+  $('#vazio').hidden=itens.length>0;
+}
+function renderAll(){renderSocial();renderFiltro();renderGrid();renderCart();}
+
+/* ===== SACOLA ===== */
+function addCart(id){cart[id]=(cart[id]||0)+1;renderCart();renderSacola();toast('Adicionado na sacola 💖');const b=$('#cartBtn');b.classList.remove('pulse');void b.offsetWidth;b.classList.add('pulse');}
+function qty(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];renderCart();renderSacola();}
+function total(){return Object.entries(cart).reduce((s,[id,q])=>{const it=state.itens.find(i=>i.id==id);return s+(it?it.preco*q:0);},0);}
+function renderCart(){const n=Object.values(cart).reduce((a,b)=>a+b,0);$('#cartCount').textContent=n;$('#cartTotal').textContent=brl(total());}
+function abrirSacola(){renderSacola();$('#ovSacola').hidden=false;}
+function renderSacola(){
+  const ids=Object.keys(cart),el=$('#sacolaItens');
+  el.innerHTML=ids.length?ids.map(id=>{const it=state.itens.find(i=>i.id==id);if(!it)return '';const q=cart[id];
+    return '<div class="srow"><img src="'+it.foto+'"><div class="sinfo"><b>'+esc(it.nome)+'</b><span>'+brl(it.preco)+'</span></div><div class="qtd"><button onclick="qty('+id+',-1)">−</button><span>'+q+'</span><button onclick="qty('+id+',1)">+</button></div></div>';}).join('')
+  :'<p class="hint">Sua sacola está vazia 🌸</p>';
+  $('#subTotal').textContent=brl(total());$('#totPix').textContent=brl(total());
+}
+function fechar(id){document.getElementById(id).hidden=true;}
+
+/* ===== PIX ===== */
+function emv(id,v){return id+String(v.length).padStart(2,'0')+v;}
+function clean(s,n){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z0-9 ]/g,'').toUpperCase().slice(0,n);}
+function crc16(s){let c=0xFFFF;for(let i=0;i<s.length;i++){c^=s.charCodeAt(i)<<8;for(let j=0;j<8;j++){c=(c&0x8000)?((c<<1)^0x1021)&0xFFFF:(c<<1)&0xFFFF;}}return c.toString(16).toUpperCase().padStart(4,'0');}
+function pixPayload(key,name,city,amount){let p=emv('00','01')+emv('26',emv('00','br.gov.bcb.pix')+emv('01',key))+emv('52','0000')+emv('53','986');if(amount>0)p+=emv('54',amount.toFixed(2));p+=emv('58','BR')+emv('59',clean(name,25)||'LOJA')+emv('60',clean(city,15)||'TERESINA')+emv('62',emv('05','***'))+'6304';return p+crc16(p);}
+function msgPedido(){const lines=Object.entries(cart).map(([id,q])=>{const it=state.itens.find(i=>i.id==id);return '• '+q+'x '+(it?it.nome:'item')+' — '+brl(it?it.preco*q:0);});return 'Olá! 💖 Quero fechar meu pedido:\n'+lines.join('\n')+'\nTotal: '+brl(total());}
+function abrirPix(){
+  if(!Object.keys(cart).length){toast('Sacola vazia 🌸');return;}
+  $('#ovSacola').hidden=true;$('#ovPix').hidden=false;
+  const qr=$('#qr');qr.innerHTML='';
+  if(state.cfg.pix){
+    const payload=pixPayload(state.cfg.pix,state.cfg.titular||state.cfg.nome,state.cfg.cidade||'Teresina',total());
+    $('#pixCode').value=payload;$('#pixChave').textContent='Chave Pix: '+state.cfg.pix;$('#qrWrap').hidden=false;
+    try{new QRCode(qr,{text:payload,width:200,height:200,correctLevel:QRCode.CorrectLevel.M});}catch(e){$('#qrWrap').hidden=true;}
+  }else{$('#pixCode').value='';$('#pixChave').textContent='Pix ainda não configurado — combine pelo WhatsApp 💬';$('#qrWrap').hidden=true;}
+  $('#zapPedido').href=waLink()+'?text='+encodeURIComponent(msgPedido());
+}
+function copiarPix(){const t=$('#pixCode');if(!t.value){toast('Nada para copiar 🌸');return;}t.select();document.execCommand('copy');try{navigator.clipboard&&navigator.clipboard.writeText(t.value);}catch(e){}toast('Código copiado 💖');}
+function confirmarPedido(){cart={};renderCart();fechar('ovPix');fechar('ovSacola');toast('Pedido enviado com sucesso 💖');}
+
+/* ===== ACESSO SECRETO AO PAINEL ===== */
+let taps=0,tapTimer=null;
+function secretTap(){taps++;clearTimeout(tapTimer);tapTimer=setTimeout(()=>taps=0,1500);if(taps>=7){taps=0;abrirAdmin();}}
+document.addEventListener('keydown',e=>{if(e.ctrlKey&&e.shiftKey&&(e.key==='E'||e.key==='e')){e.preventDefault();abrirAdmin();}});
+function abrirAdmin(){$('#ovAdmin').hidden=false;preencherCfg();renderLista();$('#countModelos').textContent=state.itens.length+' modelo(s)';}
+function preencherCfg(){$('#cNome').value=state.cfg.nome||'';$('#cWhats').value=state.cfg.whats||'';$('#cInsta').value=state.cfg.insta||'';$('#cPix').value=state.cfg.pix||'';$('#cTitular').value=state.cfg.titular||'';$('#cCidade').value=state.cfg.cidade||'';}
+function salvarCfg(){state.cfg={nome:$('#cNome').value.trim(),whats:$('#cWhats').value.replace(/\D/g,''),insta:$('#cInsta').value.trim(),pix:$('#cPix').value.trim(),titular:$('#cTitular').value.trim(),cidade:$('#cCidade').value.trim()};save();renderSocial();toast('Configurações salvas 💖');}
+
+/* ===== ADESIVOS ===== */
+function lerFoto(inp){const f=inp.files[0];if(!f)return;const rd=new FileReader();rd.onload=()=>{const img=new Image();img.onload=()=>{const max=700;let w=img.width,h=img.height;if(w>max||h>max){const r=Math.min(max/w,max/h);w=Math.round(w*r);h=Math.round(h*r);}const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,w,h);x.drawImage(img,0,0,w,h);fotoData=c.toDataURL('image/jpeg',0.82);prev();};img.src=rd.result;};rd.readAsDataURL(f);}
+function prev(){const src=fotoData||$('#aFotoUrl').value.trim();const el=$('#aPreview');if(src){el.src=src;el.hidden=false;}else el.hidden=true;}
+function salvarAdesivo(){
+  const nome=$('#aNome').value.trim(),preco=parseFloat(String($('#aPreco').value).replace(',','.'));
+  if(!nome||!(preco>=0)){toast('Preencha nome e preço 🌸');return;}
+  const foto=fotoData||$('#aFotoUrl').value.trim();
+  if(!foto){toast('Adicione uma foto 💅');return;}
+  const obj={id:editId||Date.now(),foto,nome,preco,cat:$('#aCat').value.trim(),cod:$('#aCod').value.trim(),desc:$('#aDesc').value.trim()};
+  if(editId){const i=state.itens.findIndex(x=>x.id===editId);if(i>-1)state.itens[i]=obj;}
+  else{if(state.itens.length>=100){toast('Limite de 100 fotos ⚠️');return;}state.itens.unshift(obj);}
+  save();limparForm();renderAll();renderLista();$('#countModelos').textContent=state.itens.length+' modelo(s)';toast('Adesivo salvo 💖');
+}
+function limparForm(){editId=null;fotoData='';['aFotoUrl','aNome','aPreco','aCat','aCod','aDesc'].forEach(id=>$('#'+id).value='');$('#aFotoFile').value='';$('#aPreview').hidden=true;$('#cancelEdit').hidden=true;}
+function cancelarEdicao(){limparForm();}
+function editItem(id){const it=state.itens.find(i=>i.id===id);if(!it)return;editId=id;fotoData=it.foto.startsWith('data:')?it.foto:'';$('#aFotoUrl').value=it.foto.startsWith('data:')?'':it.foto;$('#aNome').value=it.nome;$('#aPreco').value=String(it.preco).replace('.',',');$('#aCat').value=it.cat||'';$('#aCod').value=it.cod||'';$('#aDesc').value=it.desc||'';prev();$('#cancelEdit').hidden=false;toast('Editando — ajuste e salve ✏️');}
+function delItem(id){if(!confirm('Remover este adesivo?'))return;state.itens=state.itens.filter(i=>i.id!==id);delete cart[id];save();renderAll();renderLista();}
+function zerar(){if(!confirm('Apagar TODOS os adesivos do catálogo?'))return;state.itens=[];cart={};save();renderAll();renderLista();toast('Catálogo zerado 🗑️');}
+function renderLista(){$('#listaAdmin').innerHTML=state.itens.length?state.itens.map(i=>'<div class="lrow"><img src="'+i.foto+'"><div class="sinfo"><b>'+esc(i.nome)+'</b><span>'+brl(i.preco)+(i.cat?' • '+esc(i.cat):'')+'</span></div><button class="mini" onclick="editItem('+i.id+')">✏️</button><button class="mini" onclick="delItem('+i.id+')">🗑️</button></div>').join(''):'<p class="hint">Nenhum adesivo ainda 🌸</p>';}
+
+/* ===== BAIXAR .HTML ===== */
+function baixar(){
+  fechar('ovAdmin');
+  setTimeout(()=>{
+    const data=JSON.stringify(state).replace(/</g,'\\u003c');
+    let html='<!DOCTYPE html>\n'+document.documentElement.outerHTML;
+    html=html.replace(/<script id="dados" type="application\/json">[\s\S]*?<\/script>/,()=>'<script id="dados" type="application/json">'+data+'<\/script>');
+    const blob=new Blob([html],{type:'text/html'});
+    const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='index.html';a.click();
+    toast('Arquivo index.html baixado ⬇️');
+  },300);
+}
+
+/* ===== INIT ===== */
+document.addEventListener('DOMContentLoaded',()=>{
+  load();renderAll();
+  $('#logo').addEventListener('click',secretTap);
+  document.querySelector('.crown').addEventListener('click',secretTap);
+  $('#busca').addEventListener('input',renderGrid);
+  $('#filtro').addEventListener('change',renderGrid);
+  $('#cartBtn').addEventListener('click',abrirSacola);
+  $('#aFotoUrl').addEventListener('input',prev);
+  document.querySelectorAll('.overlay').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.hidden=true;}));
+});
+</script>
+
+</body></html>
